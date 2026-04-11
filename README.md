@@ -18,6 +18,7 @@ Limpeza de tela automática para facilitar a leitura.
 Opção de jogar novamente ao final da partida.
 
 Membros:
+
 Artur Andrade Alves Correia
 
 Arthur Pelisson Rodriguez

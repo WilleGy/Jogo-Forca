@@ -19,5 +19,7 @@ Opção de jogar novamente ao final da partida.
 
 Membros:
 Artur Andrade Alves Correia
+
 Arthur Pelisson Rodriguez
+
 Guilherme Wille Guimarães
